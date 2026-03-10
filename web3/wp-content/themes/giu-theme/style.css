@@ -1,0 +1,62 @@
+/*
+Theme Name: Global International University
+Author: Tuyen Dev
+Description: International University WordPress Theme
+Version: 1.0
+*/
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family: 'Inter', sans-serif;color:#111;}
+a{text-decoration:none;}
+
+header{
+background:#111;
+color:#fff;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header a{
+color:#fff;
+margin-left:25px;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+}
+
+.hero h1{
+font-size:60px;
+font-family:'Playfair Display',serif;
+}
+
+.section{
+padding:100px 8%;
+}
+
+.blog-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+.blog-card{
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+padding:20px;
+}
+
+footer{
+background:#111;
+color:#fff;
+text-align:center;
+padding:40px;
+}
